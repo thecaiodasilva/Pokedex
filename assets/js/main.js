@@ -1,7 +1,7 @@
 const pokemonList = document.getElementById('pokemonList')
 const loadMoreButton = document.getElementById('loadMoreButton')
 
-const maxRecords = 1008
+const maxRecords = 1025
 const limit = 100
 let offset = 0;
 
