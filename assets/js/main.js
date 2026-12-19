@@ -1,8 +1,8 @@
 const pokemonList = document.getElementById('pokemonList')
 const loadMoreButton = document.getElementById('loadMoreButton')
 
-const maxRecords = 1025
-const limit = 100
+const maxRecords = 3333
+const limit = 333
 let offset = 0;
 
 function convertPokemonToLi(pokemon) {
